@@ -1,0 +1,11 @@
+# Static site: the repository contains a single prebuilt HTML page (R2.html)
+# with inlined CSS/JS, so there is no build step or package manager.
+[build]
+  publish = "."
+  command = ""
+
+# There is no index.html, so serve R2.html at the site root.
+[[redirects]]
+  from = "/"
+  to = "/R2.html"
+  status = 200
